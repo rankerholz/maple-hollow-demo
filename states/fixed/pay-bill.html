@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<meta name="auditable-test-state" content="fixed">
+<meta name="description" content="Official website of the City of Maple Hollow, Minnesota (fictional demo city).">
+<title>Pay Utility Bill | City of Maple Hollow, MN</title><link rel="icon" href="assets/img/seal.svg">
+<link rel="stylesheet" href="assets/css/city.css">
+<style>
+</style>
+</head>
+<body class="page-pay">
+<a class="skip" href="#main">Skip to main content</a><header class="site-header">
+  <div class="alert">
+    <div class="wrap">
+      <span class="alert-tag">Alert</span>
+<p>Snow emergency declared through Wednesday 7 a.m. Park on the even-numbered side of the street. <a href="news.html#snow">Snow emergency rules</a></p>    </div>
+  </div>
+  <div class="utility">
+    <div class="wrap">
+<span>Questions? Call City Hall <a href="tel:+15550100142">(555) 010-0142</a></span>      <span class="spacer"></span>
+      <form class="iwant" action="#" data-nav="go"><label for="iwant" class="sr-only">I want to</label><select id="iwant"><option value="">I want to…</option><option value="pay-bill.html">Pay my utility bill</option><option value="meetings.html">Find a council agenda</option><option value="contact.html">Report a concern</option></select> <button type="submit" class="go">Go</button></form>
+<button type="button" class="icon-btn"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 100 20 10 10 0 000-20zm6.9 6h-3a15.7 15.7 0 00-1.4-3.6A8 8 0 0118.9 8zM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4zM4.3 14a8.2 8.2 0 010-4h3.4a16.5 16.5 0 000 4zm.8 2h3a15.7 15.7 0 001.4 3.6A8 8 0 015.1 16zm3-8h-3a8 8 0 014.4-3.6A15.7 15.7 0 008.1 8zM12 20c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4zm2.3-6H9.7a14.7 14.7 0 010-4h4.6a14.7 14.7 0 010 4zm.3 5.6a15.7 15.7 0 001.4-3.6h3a8 8 0 01-4.4 3.6zm1.7-5.6a16.5 16.5 0 000-4h3.4a8.2 8.2 0 010 4z"/></svg> Translate</button>    </div>
+  </div>
+  <div class="masthead">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+<img src="assets/img/seal.svg" width="64" height="64" alt=""><span class="brand-name">City of Maple Hollow<small>Minnesota</small></span>      </a>
+      <form class="site-search" role="search" action="#" data-search>
+        <label for="q" class="sr-only">Search the city website</label>
+        <input id="q" type="search" placeholder="Search" autocomplete="off" aria-controls="search-results">
+        <button type="submit">Search</button>
+        <ul class="search-results" id="search-results" hidden></ul>
+      </form>
+    </div>
+  </div>
+  <nav class="mainnav" aria-label="Main">
+    <div class="wrap">
+      <ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="pay-bill.html" aria-current="page">Pay Utility Bill</a></li>
+<li><a href="meetings.html">Council Meetings</a></li>
+<li><a href="news.html">News & Events</a></li>
+<li><a href="contact.html">Contact</a></li>
+        <li class="has-sub">
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="dept-menu">Departments <span aria-hidden="true">▾</span></button>
+          <ul class="submenu" id="dept-menu" hidden>
+            <li><a href="contact.html#administration">Administration</a></li>
+            <li><a href="contact.html#public-works">Public Works</a></li>
+            <li><a href="contact.html#parks">Parks &amp; Recreation</a></li>
+            <li><a href="contact.html#police">Police</a></li>
+            <li><a href="contact.html#utilities">Utility Billing</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<main id="main" class="main" tabindex="-1"><div class="page-head"><div class="wrap">
+  <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">Home</a></li><li>Pay Utility Bill</li></ol></nav>
+  <h1>Pay your utility bill</h1>
+</div></div>
+<div class="wrap content">
+  <div class="two-col">
+    <div>
+      <p>Pay water, sewer, storm water and trash charges online. Payments post the next business day. This is a demo form: no payment is processed.</p>
+<p>When you are finished, select <strong>Review payment</strong>. You can check your details before anything is submitted.</p><p>Required fields are marked with an asterisk (<span aria-hidden="true">*</span><span class="sr-only">asterisk</span>) and the word “required.”</p>
+      <form class="form" id="payform" action="#" novalidate data-pay>
+<h2>Account details</h2>
+        <fieldset><legend>Bill type</legend>
+          <div class="radio-row"><label><input type="radio" name="btype" checked> Residential</label><label><input type="radio" name="btype"> Commercial</label></div>
+        </fieldset>
+
+        <div class="field" data-req>
+          <label for="acct">Utility account number <span aria-hidden="true">*</span> (required)</label>
+          <p class="hint" id="acct-hint">10 digits, printed at the top right of your bill. Example: 2048100317</p>
+          <input id="acct" type="text" inputmode="numeric" required aria-describedby="acct-hint acct-err">
+          <p class="error-text" id="acct-err" hidden></p>
+        </div>
+
+        <div class="field" data-req>
+          <label for="pname">Name on account <span aria-hidden="true">*</span> (required)</label>
+          <input id="pname" type="text" autocomplete="name" aria-describedby="pname-err">
+          <p class="error-text" id="pname-err" hidden></p>
+        </div>
+        <div class="field">
+          <label for="pemail">Email for receipt</label>
+          <input id="pemail" type="email" autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="start">Service start date</label>
+<p class="hint" id="start-hint">Format: MM/DD/YYYY</p>          <input id="start" type="text" aria-describedby="start-hint" placeholder="MM/DD/YYYY">
+        </div>
+
+        <h2>Payment</h2>
+        <div class="field">
+          <label for="amt">Payment amount (USD) <span aria-hidden="true">*</span> (required)</label>
+          <input id="amt" type="number" min="1" max="5000" step="0.01" inputmode="decimal" required>
+        </div>
+        <div class="field">
+<label for="method">Payment method</label><select id="method"><option>Credit or debit card</option><option>Bank account (ACH)</option></select>        </div>
+        <div class="field">
+<label for="card">Card number</label><input id="card" type="text" inputmode="numeric" autocomplete="cc-number">        </div>
+
+        <h2>Billing address</h2>
+<div class="check"><input type="checkbox" id="same" checked data-same><label for="same">Billing address is the same as my service address on file</label></div>        <div data-billing hidden>
+          <div class="field"><label for="b-street">Street address</label><input id="b-street" type="text" autocomplete="street-address"></div>
+          <div class="field"><label for="b-zip">ZIP code</label><input id="b-zip" type="text" autocomplete="postal-code"></div>
+        </div>
+
+        <div class="check"><input type="checkbox" id="autopay"><label for="autopay">Enroll in AutoPay for future bills</label></div>
+
+        <div class="review" data-review hidden tabindex="-1" aria-labelledby="review-h">
+          <h2 id="review-h">Review your payment</h2>
+          <p data-review-text></p>
+          <button type="button" class="btn" data-confirm>Confirm payment</button> <button type="button" class="btn secondary" data-edit>Edit</button>
+        </div>
+        <div class="notice-box" data-paid hidden role="status"></div>
+
+        <p>
+<button type="submit" class="btn">Review payment</button>        </p>
+      </form>
+    </div>
+
+    <aside aria-label="Billing help">
+      <div class="sidebar-box">
+        <h2>Resident portal</h2>
+        <p>Sign in to see past bills and usage.</p>
+        <form action="#" class="form" data-login onsubmit="return false">
+          <div class="field"><label for="lu">Email</label><input id="lu" type="email" autocomplete="username"></div>
+          <div class="field"><label for="lp">Password</label><input id="lp" type="password" autocomplete="current-password"></div>
+          <button type="submit" class="btn">Sign in</button>
+        </form>
+      </div>
+      <div class="sidebar-box">
+        <h2>2027 utility rates</h2>
+        <table class="data">
+          <caption class="sr-only">Monthly utility rates</caption>
+          <tr><th scope="col">Service</th><th scope="col">Monthly rate</th></tr>
+          <tr><td>Water base</td><td>$18.40</td></tr>
+          <tr><td>Sewer base</td><td>$24.10</td></tr>
+          <tr><td>Trash (64 gal)</td><td>$16.75</td></tr>
+        </table>
+      </div>
+    </aside>
+  </div>
+</div>
+</main><footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+<h2>City Hall</h2>        <p>100 Lakeview Avenue<br>Maple Hollow, MN 55000</p>
+        <p>Monday–Friday, 8:00 a.m. to 4:30 p.m.</p>
+      </div>
+      <div>
+<h2>Quick Links</h2>        <ul>
+          <li><a href="pay-bill.html">Pay Utility Bill</a></li>
+          <li><a href="meetings.html">Agendas &amp; Minutes</a></li>
+          <li><a href="contact.html">Report a Concern</a></li>
+          <li><a href="news.html">City News</a></li>
+        </ul>
+      </div>
+      <div>
+<h2>Stay Connected</h2>        <p>Follow the city for snow emergencies, road closures and events.</p>
+        <div class="social">
+<a href="#" aria-label="Maple Hollow on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></svg></a><a href="#" aria-label="Maple Hollow on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4l4 5.5L16.5 4H20l-6.2 7.3L20.5 20h-4l-4.4-6-5 6H3.6l6.8-8z"/></svg></a><a href="#" aria-label="Maple Hollow on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 00-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 002.4 7.2 26 26 0 002 12a26 26 0 00.4 4.8 2.5 2.5 0 001.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 001.8-1.8A26 26 0 0022 12a26 26 0 00-.4-4.8zM10 15V9l5.2 3z"/></svg></a>        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 City of Maple Hollow. Fictional demo website for accessibility testing; not a real city.</span>
+      <span class="lab-state">Test lab state: fixed</span>
+    </div>
+  </div>
+</footer>
+<div class="cookie" role="region" aria-label="Cookie notice" data-cookie hidden><div class="wrap"><p>This site uses cookies to measure site traffic. You can accept or decline analytics cookies.</p><button type="button" class="btn" data-cookie-choice>Accept</button><button type="button" class="btn secondary" data-cookie-choice>Decline</button></div></div>
+<script>window.LAB = [];</script>
+<script src="assets/js/city.js"></script>
+</body>
+</html>
